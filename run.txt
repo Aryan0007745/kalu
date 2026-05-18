@@ -1,0 +1,25 @@
+Steps
+1. Open Docker Desktop
+Press Windows key
+Search Docker Desktop
+Open it
+Wait until it shows:
+Docker Desktop is running
+2. Verify Docker
+
+Run:
+
+docker --version
+
+Then:
+
+docker ps
+
+If no error comes, Docker is working.
+
+3. Build Image
+docker build -t rajapp .
+
+4. Run Container
+docker run rajapp
+docker images
